@@ -1,7 +1,7 @@
 
 # Nandhu Krishnan
 
-### Computer Science Graduate-in-Progress | Cybersecurity Enthusiast | SOC & Security Labs
+### Computer Science Graduate | Cybersecurity Enthusiast | SOC & Security Labs
 
 I’m a Computer Science student from Kerala, India, passionate about cybersecurity, security operations, and building practical technical projects.
 
